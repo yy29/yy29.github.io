@@ -74,6 +74,9 @@ Yosuke Bando, Yujen Lai, <ins>Youyang Ng</ins>, Kenichi Maeda, Takeshi Sakoda, T
 1. **Sheet Processing Apparatus**  
 <ins>Youyang Ng</ins>  
 *US9359165B2, 2016 ([patent](https://patents.google.com/patent/US9359165B2/en))*
+1. **Substrate Processing Apparatus, Substrate Processing Method, And Semiconductor Device Manufacturing Method**  
+Tomohiko Sugita, <ins>Youyang Ng</ins>, Miyuki Kouda, Yumi Mori, Shiguma Kato  
+*US19/561102, 2026, patent application*
 1. **Image Processing Apparatus and Image Processing Method**  
 Yumi Mori, Miyuki Kouda, <ins>Youyang Ng</ins>  
 *US19/321622, 2025, patent application ([patent](https://patents.google.com/patent/US20260278996A1/en))*
